@@ -1,0 +1,8 @@
+# Entornos virtuales
+  entorno_lab/
+  venv/
+  env/
+
+# Archivos compilados de Python
+  __pycache__/
+  *.pyc
